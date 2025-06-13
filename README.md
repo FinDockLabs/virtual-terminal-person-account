@@ -1,4 +1,4 @@
-<a href="https://githubsfdeploy.herokuapp.com?owner=ashley-findock&repo=virtual-terminal-person-account&ref=main">
+<a href="https://githubsfdeploy.herokuapp.com?owner=FinDockLabs&repo=virtual-terminal-person-account&ref=main">
   <img alt="Deploy to Salesforce"
        src="https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/deploy.png">
 </a>
